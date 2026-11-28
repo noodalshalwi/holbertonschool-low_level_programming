@@ -69,6 +69,7 @@ void print_all(const char * const format, ...)
 	unsigned int i;
 	unsigned int j;
 	char *sep;
+
 	void (*funcs[4])(va_list, char *) = {
 		print_char, print_int, print_float, print_str
 	};

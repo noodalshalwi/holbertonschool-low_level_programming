@@ -3,6 +3,14 @@
 
 #include <stddef.h>
 
+/**
+ * struct list_s - singly linked list
+ * @str: string stored in the node
+ * @len: length of the string
+ * @next: pointer to the next node
+ *
+ * Description: structure representing a node in a singly linked list
+ */
 typedef struct list_s
 {
 	char *str;

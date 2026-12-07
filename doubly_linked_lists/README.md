@@ -1,0 +1,17 @@
+
+# Doubly Linked Lists
+
+This project introduces doubly linked lists in C.
+
+## Data Structure
+
+Each node contains:
+- `n`: the integer value.
+- `prev`: pointer to the previous node.
+- `next`: pointer to the next node.
+
+## Tasks
+
+### 0. Print list
+
+Write a function that prints all the elements of a doubly linked list and returns the number of nodes.

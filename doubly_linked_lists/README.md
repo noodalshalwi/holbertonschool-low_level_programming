@@ -15,3 +15,6 @@ Each node contains:
 ### 0. Print list
 
 Write a function that prints all the elements of a doubly linked list and returns the number of nodes.
+### 1. List length
+
+Write a function that returns the number of elements in a doubly linked list.

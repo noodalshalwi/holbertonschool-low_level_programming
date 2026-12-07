@@ -30,3 +30,6 @@ Write a function that frees a doubly linked list.
 ### 5. Get node at index
 
 Write a function that returns the nth node of a doubly linked list.
+### 6. Sum list
+
+Write a function that returns the sum of all the data (n) of a doubly linked list.

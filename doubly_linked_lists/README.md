@@ -24,3 +24,6 @@ Write a function that adds a new node at the beginning of a doubly linked list.
 ### 3. Add node at the end
 
 Write a function that adds a new node at the end of a doubly linked list.
+### 4. Free list
+
+Write a function that frees a doubly linked list.

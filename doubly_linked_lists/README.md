@@ -36,3 +36,7 @@ Write a function that returns the sum of all the data (n) of a doubly linked lis
 ### 7. Insert at index
 
 Write a function that inserts a new node at a given position in a doubly linked list.
+
+### 8. Delete at index
+
+Write a function that deletes a node at a given position in a doubly linked list.

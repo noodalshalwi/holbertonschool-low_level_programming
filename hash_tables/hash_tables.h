@@ -1,4 +1,3 @@
-
 #ifndef HASH_TABLES_H
 #define HASH_TABLES_H
 
@@ -32,6 +31,6 @@ unsigned long int key_index(const unsigned char *key, unsigned long int size);
 int update_node(hash_node_t *node, const char *value);
 hash_node_t *create_node(const char *key, const char *value);
 int hash_table_set(hash_table_t *ht, const char *key, const char *value);
+char *hash_table_get(const hash_table_t *ht, const char *key);
 
 #endif
-

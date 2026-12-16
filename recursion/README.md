@@ -43,3 +43,9 @@ The function returns -1 if the number is negative or does not have a natural squ
 A function that checks whether an integer is a prime number using recursion.
 
 The function returns 1 if the number is prime and 0 otherwise. Numbers less than 2 are not prime.
+
+## Task 7: is_palindrome
+
+An advanced function that checks whether a string is a palindrome using recursion.
+
+The function returns 1 if the string reads the same forward and backward, and 0 otherwise. An empty string is considered a palindrome.

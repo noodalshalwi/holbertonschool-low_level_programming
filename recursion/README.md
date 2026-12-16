@@ -13,3 +13,9 @@ The function prints one character at a time and calls itself with the next chara
 A function that prints a string in reverse using recursion.
 
 The function first reaches the end of the string, then prints each character while the recursive calls return.
+
+## Task 2: _strlen_recursion
+
+A function that returns the length of a string using recursion.
+
+The function returns zero at the null terminator and adds one for each preceding character.

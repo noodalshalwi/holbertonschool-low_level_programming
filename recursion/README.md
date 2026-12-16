@@ -49,3 +49,9 @@ The function returns 1 if the number is prime and 0 otherwise. Numbers less than
 An advanced function that checks whether a string is a palindrome using recursion.
 
 The function returns 1 if the string reads the same forward and backward, and 0 otherwise. An empty string is considered a palindrome.
+
+## Task 8: wildcmp
+
+An advanced function that compares two strings using recursion.
+
+The second string can contain the wildcard character '*', which can represent any sequence of characters, including an empty string. The function returns 1 if the strings can be considered identical and 0 otherwise.

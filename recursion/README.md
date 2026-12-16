@@ -7,3 +7,9 @@ This project contains exercises about recursion in C.
 A function that prints a string followed by a new line using recursion.
 
 The function prints one character at a time and calls itself with the next character until it reaches the null terminator.
+
+## Task 1: _print_rev_recursion
+
+A function that prints a string in reverse using recursion.
+
+The function first reaches the end of the string, then prints each character while the recursive calls return.

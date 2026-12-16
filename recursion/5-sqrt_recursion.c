@@ -7,7 +7,7 @@
  *
  * Return: natural square root, or -1 if none exists
  */
-static int find_sqrt(int n, int guess)
+int find_sqrt(int n, int guess)
 {
 	if (guess != 0 && guess > n / guess)
 		return (-1);

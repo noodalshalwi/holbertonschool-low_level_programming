@@ -31,3 +31,9 @@ The function returns -1 for negative numbers, 1 for zero, and multiplies the num
 A function that returns the value of x raised to the power of y using recursion.
 
 The function returns -1 if the exponent is negative and 1 if the exponent is zero.
+
+## Task 5: _sqrt_recursion
+
+A function that returns the natural square root of a number using recursion.
+
+The function returns -1 if the number is negative or does not have a natural square root.

@@ -122,7 +122,11 @@ void display_header(unsigned char *buf)
 	size = (buf[EI_CLASS] == ELFCLASS32) ? 4 : 8;
 	printf("ELF Header:\n  Magic:   ");
 	for (i = 0; i < EI_NIDENT; i++)
-		printf("%02x ", buf[i]);
+	{
+		printf("%02x", buf[i]);
+		if (i < EI_NIDENT - 1)
+			printf(" ");
+	}
 	printf("\n  Class:                             ");
 	printf("%s\n", buf[EI_CLASS] == ELFCLASS32 ? "ELF32" : "ELF64");
 	printf("  Data:                              ");
@@ -140,7 +144,7 @@ void display_header(unsigned char *buf)
 	type = (unsigned int)get_value(buf, 16, 2, little);
 	print_type(type);
 	entry = get_value(buf, 24, size, little);
-	printf("\n  Entry point address:               0x%lx\n", entry);
+	printf("  Entry point address:               0x%lx\n", entry);
 }
 
 /**

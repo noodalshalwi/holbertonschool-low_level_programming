@@ -37,3 +37,9 @@ The function returns -1 if the exponent is negative and 1 if the exponent is zer
 A function that returns the natural square root of a number using recursion.
 
 The function returns -1 if the number is negative or does not have a natural square root.
+
+## Task 6: is_prime_number
+
+A function that checks whether an integer is a prime number using recursion.
+
+The function returns 1 if the number is prime and 0 otherwise. Numbers less than 2 are not prime.

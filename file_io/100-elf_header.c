@@ -135,9 +135,9 @@ void display_header(unsigned char *buf)
 	else
 		printf("2's complement, big endian\n");
 	version = get_value(buf, 20, 4, little);
-	printf("  Version:                           %lu ", version);
+	printf("  Version:                           %lu", version);
 	if (version == EV_CURRENT)
-		printf("(current)");
+		printf(" (current)");
 	printf("\n");
 	print_osabi(buf[EI_OSABI]);
 	printf("  ABI Version:                       %u\n", buf[EI_ABIVERSION]);

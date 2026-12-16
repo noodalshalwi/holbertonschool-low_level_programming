@@ -25,3 +25,9 @@ The function returns zero at the null terminator and adds one for each preceding
 A function that returns the factorial of a given number using recursion.
 
 The function returns -1 for negative numbers, 1 for zero, and multiplies the number by the factorial of the previous number.
+
+## Task 4: _pow_recursion
+
+A function that returns the value of x raised to the power of y using recursion.
+
+The function returns -1 if the exponent is negative and 1 if the exponent is zero.

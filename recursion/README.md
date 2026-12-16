@@ -19,3 +19,9 @@ The function first reaches the end of the string, then prints each character whi
 A function that returns the length of a string using recursion.
 
 The function returns zero at the null terminator and adds one for each preceding character.
+
+## Task 3: factorial
+
+A function that returns the factorial of a given number using recursion.
+
+The function returns -1 for negative numbers, 1 for zero, and multiplies the number by the factorial of the previous number.
